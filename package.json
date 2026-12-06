@@ -1,6 +1,6 @@
 {
   "name": "guardrail-agent",
-  "version": "0.4.9",
+  "version": "0.5.0",
   "description": "Pre-execution security for AI coding agents. 14 free guards that block dangerous commands and file writes before they run, plus 48 Pro guards. 14-day Pro trial via Stripe (card required, then EUR 29/month, cancel any time).",
   "bin": {
     "guardrail": "./bin/guardrail.sh"
@@ -8,7 +8,7 @@
   "scripts": {
     "typecheck": "bash -n bin/guardrail.sh install.sh dispatchers/*.sh lib/*.sh guards/core/*.sh",
     "test": "./tests/regression.sh && ./tests/npm-pack-install.sh && ./tests/adversarial.sh && ./tests/installer-adversarial.sh && ./tests/pre-edit.sh && ./tests/new-guards.sh && ./tests/trial-stamp.sh",
-    "postinstall": "echo '\\n  Run: npx guardrail-agent init\\n'"
+    "postinstall": "echo '\\n  GuardRail downloaded. Three commands:\\n\\n  1. npx guardrail-agent init      installs 14 core guards into Claude Code\\n  2. guardrail pentest             watches them block real attacks\\n  3. guardrail upgrade --trial     48 Pro guards, 14 days free via Stripe\\n\\n  Docs: https://guardrail.promptandbuild.de\\n'"
   },
   "keywords": [
     "ai-safety",
